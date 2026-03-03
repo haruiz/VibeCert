@@ -1,0 +1,93 @@
+{
+  "page_size": "A4_LANDSCAPE",
+  "background_fit_mode": "contain",
+  "units": "normalized",
+  "elements": [
+    {
+      "id": "certificate-title",
+      "type": "text",
+      "role": "certificate_title",
+      "x": 0.2,
+      "y": 0.16,
+      "w": 0.6,
+      "h": 0.1,
+      "rotation": 0,
+      "fontSize": 44,
+      "fontFamily": "Helvetica",
+      "fontWeight": "bold",
+      "align": "center",
+      "color": "#111111"
+    },
+    {
+      "id": "student-name",
+      "type": "text",
+      "role": "student_name",
+      "x": 0.18,
+      "y": 0.42,
+      "w": 0.64,
+      "h": 0.11,
+      "rotation": 0,
+      "fontSize": 40,
+      "fontFamily": "Helvetica",
+      "fontWeight": "bold",
+      "align": "center",
+      "color": "#111111"
+    },
+    {
+      "id": "course-title",
+      "type": "text",
+      "role": "course_title",
+      "x": 0.2,
+      "y": 0.56,
+      "w": 0.6,
+      "h": 0.08,
+      "rotation": 0,
+      "fontSize": 24,
+      "fontFamily": "Helvetica",
+      "fontWeight": "normal",
+      "align": "center",
+      "color": "#222222"
+    },
+    {
+      "id": "prof-name",
+      "type": "text",
+      "role": "professor_name",
+      "x": 0.62,
+      "y": 0.83,
+      "w": 0.28,
+      "h": 0.06,
+      "rotation": 0,
+      "fontSize": 24,
+      "fontFamily": "Helvetica",
+      "fontWeight": "bold",
+      "align": "center",
+      "color": "#111111"
+    },
+    {
+      "id": "date-text",
+      "type": "text",
+      "role": "date",
+      "x": 0.1,
+      "y": 0.83,
+      "w": 0.25,
+      "h": 0.06,
+      "rotation": 0,
+      "fontSize": 20,
+      "fontFamily": "Helvetica",
+      "fontWeight": "normal",
+      "align": "left",
+      "color": "#111111"
+    },
+    {
+      "id": "signature",
+      "type": "image",
+      "role": "signature",
+      "x": 0.64,
+      "y": 0.69,
+      "w": 0.22,
+      "h": 0.12,
+      "rotation": 0,
+      "imageFit": "contain"
+    }
+  ]
+}

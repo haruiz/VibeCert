@@ -1,0 +1,17 @@
+.DS_Store
+
+# Runtime uploads
+uploads/
+
+# Frontend dependencies and build output
+frontend/node_modules/
+frontend/dist/
+frontend/*.tsbuildinfo
+
+# Backend virtualenv and caches
+backend/.venv/
+backend/__pycache__/
+backend/app/__pycache__/
+
+# Python caches
+*.pyc
