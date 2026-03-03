@@ -2,6 +2,10 @@
 
 A local-first full-stack app to design certificate layouts and generate one PDF certificate per student from CSV, then download all as a ZIP. This is a vibe-coded app built with Codex to create, style, and batch-produce certificates from a visual editor.
 
+## Screenshot
+
+![Certificate Designer UI](screenshot.png)
+
 ## Main features
 
 - Visual certificate designer for positioning and resizing text elements on a live canvas.
